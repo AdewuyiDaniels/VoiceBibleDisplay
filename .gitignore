@@ -1,0 +1,19 @@
+# Python bytecode
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+venv/
+env/
+.venv/
+
+# IDE and editor directories
+.idea/
+.vscode/
+
+# Build artifacts
+dist/
+build/
+*.egg-info/
